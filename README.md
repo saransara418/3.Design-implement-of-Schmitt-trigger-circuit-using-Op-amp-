@@ -40,13 +40,17 @@ R2=39 KΩ
 
 
   **CIRCUIT DIAGRAM**
+<img width="1600" height="968" alt="WhatsApp Image 2026-12-08 at 3 52 01 PM" src="https://github.com/user-attachments/assets/e2a4db54-fe69-4c21-9728-d9e303b67d36" />
 
 
   **MODEL GRAPH:**
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-08 at 3 52 54 PM" src="https://github.com/user-attachments/assets/bff19d8b-aebb-4800-a023-bd40aa781342" />
+<img width="1379" height="1600" alt="WhatsApp Image 2026-12-08 at 3 53 25 PM" src="https://github.com/user-attachments/assets/0d28d54c-f204-4bc4-966a-c57a015beb6b" />
 
 
   **TABULATION:**
- 
+ <img width="1600" height="975" alt="WhatsApp Image 2026-12-08 at 3 54 05 PM" src="https://github.com/user-attachments/assets/98fccc24-a62e-4cba-9bc3-620e3e8ef821" />
+
 
 **MODEL CALCULATION:**
 
